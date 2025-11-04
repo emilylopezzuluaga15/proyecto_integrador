@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Estudiantes - CESDE Portal Académico</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 class="logo">Consulta de notas</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="Perfil.html">Perfil</a></li>
+        <li><a href="Estudiantes.html" class="activo">Estudiantes</a></li>
+        <li><a href="Maestros.html">Maestros</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="tabla">
+      <h2>Notas de los Estudiantes</h2>
+      <input type="text" placeholder="Buscar estudiante...">
+      <table>
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Materia</th>
+            <th>Nota</th>
+            <th>Observaciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Ana Torres</td>
+            <td>Inglés</td>
+            <td class="buena">4.5</td>
+            <td>Excelente participación</td>
+          </tr>
+          <tr>
+            <td>Mateo Rojas</td>
+            <td>Matemáticas</td>
+            <td class="media">3.8</td>
+            <td>Debe mejorar en operaciones</td>
+          </tr>
+          <tr>
+            <td>Sofía López</td>
+            <td>Ciencias</td>
+            <td class="alta">4.7</td>
+            <td>Muy buen desempeño</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p><strong>Promedio general:</strong> 4.3</p>
+      <div class="botones-perfil">
+        <button>Agregar nota</button>
+        <button>Descargar informe PDF</button>
+      </div>
+    </section>
+    <section class="calendario">
+  <h2>📅 Calendario Académico</h2>
+  <iframe src="https://calendar.google.com/calendar/embed?src=es.co%23holiday%40group.v.calendar.google.com&ctz=America%2FBogota"></iframe>
+</section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 CESDE | contacto@cesde.edu.co</p>
+  </footer>
+</body>
+</html>

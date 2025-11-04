@@ -1,0 +1,374 @@
+:root {
+  --fondo: #f7f7f7;
+  --primario: #ffd6e0;
+  --secundario: #f8a1b0;
+  --texto: #333;
+  --blanco: #fff;
+  --sombra: rgba(0, 0, 0, 0.1);
+}
+
+body.dark {
+  --fondo: #1e1e1e;
+  --primario: #3a3a3a;
+  --secundario: #c73131;
+  --texto: #f1f1f1;
+  --blanco: #2b2b2b;
+  --sombra: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  min-height: 100vh;
+  padding-top: 100px;
+  transition: background-color 0.5s, color 0.5s;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: var(--primario);
+  box-shadow: 0 3px 10px var(--sombra);
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--texto);
+  background-color: var(--blanco);
+  padding: 10px 20px;
+  border-radius: 20px;
+  transition: 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.activo {
+  background-color: var(--secundario);
+  color: #fff;
+}
+
+.tema-switch {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--secundario);
+  color: #fff;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 3px 10px var(--sombra);
+  font-weight: bold;
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.tema-switch:hover {
+  transform: rotate(20deg);
+}
+
+.banner {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+}
+
+.banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(80%);
+  animation: aparecer 1.2s ease;
+}
+
+.texto-banner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 30px 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(8px);
+  width: 80%;
+  max-width: 700px;
+  animation: deslizar 1s ease forwards;
+}
+
+.texto-banner h2 {
+  color: #c73131;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.texto-banner p {
+  color: var(--texto);
+  font-size: 1.1rem;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes deslizar {
+  from { transform: translate(-50%, -30%); opacity: 0; }
+  to { transform: translate(-50%, -50%); opacity: 1; }
+}
+
+.linea-deco {
+  border: none;
+  height: 4px;
+  width: 60px;
+  background: var(--secundario);
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+.funciones {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 30px 0;
+  animation: aparecer 1.2s ease;
+}
+
+.tarjeta {
+  background-color: var(--blanco);
+  border-radius: 20px;
+  padding: 20px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 3px 10px var(--sombra);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 5px 15px var(--sombra);
+}
+
+.tarjeta img {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.avisos {
+  background-color: var(--blanco);
+  border-radius: 20px;
+  padding: 20px 40px;
+  max-width: 800px;
+  margin: 50px auto;
+  box-shadow: 0 3px 10px var(--sombra);
+}
+
+.avisos h2 {
+  color: #c73131;
+}
+
+.avisos ul {
+  text-align: left;
+  line-height: 1.8;
+}
+
+.perfil {
+  text-align: center;
+  background-color: var(--blanco);
+  padding: 40px;
+  margin: 40px auto;
+  border-radius: 20px;
+  max-width: 500px;
+  box-shadow: 0 3px 10px var(--sombra);
+  animation: aparecer 1s ease;
+}
+
+.perfil img {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.progreso {
+  margin-top: 20px;
+}
+
+.barra {
+  width: 100%;
+  background-color: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 18px;
+}
+
+.relleno {
+  height: 100%;
+  background-color: var(--secundario);
+  border-radius: 20px;
+}
+
+.botones-perfil {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.botones-perfil button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 15px;
+  background-color: var(--primario);
+  color: var(--texto);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.botones-perfil button:hover {
+  background-color: var(--secundario);
+  color: white;
+}
+
+.tabla {
+  max-width: 900px;
+  background-color: var(--blanco);
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 3px 10px var(--sombra);
+  text-align: center;
+  animation: aparecer 1s ease;
+}
+
+.tabla h2 {
+  color: #c73131;
+}
+
+.tabla input {
+  padding: 10px;
+  border-radius: 15px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+  width: 60%;
+  background: var(--fondo);
+  transition: all 0.3s ease;
+}
+
+.tabla input:focus {
+  outline: none;
+  border-color: var(--secundario);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: var(--primario);
+}
+
+td img {
+  width: 50px;
+  border-radius: 50%;
+}
+
+.buena { color: #3b8d3b; font-weight: 600; }
+.media { color: #e6b800; font-weight: 600; }
+.alta  { color: #0096c7; font-weight: 600; }
+
+.calendario {
+  margin: 60px auto;
+  text-align: center;
+  background: var(--blanco);
+  padding: 30px;
+  max-width: 700px;
+  border-radius: 20px;
+  box-shadow: 0 3px 10px var(--sombra);
+}
+
+.calendario h2 {
+  color: #c73131;
+}
+
+.calendario iframe {
+  width: 100%;
+  height: 400px;
+  border: none;
+  border-radius: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  color: var(--texto);
+  margin-top: 50px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .banner {
+    height: 280px;
+  }
+
+  .texto-banner {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .tarjeta {
+    width: 85%;
+  }
+
+  .tabla input {
+    width: 90%;
+  }
+
+  .perfil {
+    width: 90%;
+  }
+
+  .calendario {
+    width: 90%;
+  }
+}
+
+
